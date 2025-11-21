@@ -43,3 +43,19 @@ In hun front end library hebben ze nu:
 
 system-level componenten horen in een design system. Dat zijn alleen de designs en hoe ze werken.<br>
 Componenten die vaker worden gebruikt kunnen ook in een design system, maar niet altijd.<br>
+Een component moet compostable, flexible, consistent, goed gedocumenteerd, stabiel, en accessible zijn.
+
+Niet in een design system:
+* pagina of flow specifieke UI hoort
+* Complete paginas
+* Iets wat gelinkt is aan de backend
+* Iets dat maar 1 keer gebruikt word
+* Expirimenten
+* Iets dat specifiek is aan een product
+
+Een design systeem moet niet specifiek zijn aan een bedrijf.
+
+Hoe georganiseerd binnen een organisatie?<br>
+Aparte teams
+
+
